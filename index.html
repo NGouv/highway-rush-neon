@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Highway Rush Neon</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/hud.css">
+    <link rel="stylesheet" href="css/road.css">
+    <link rel="stylesheet" href="css/city.css">
+    <link rel="stylesheet" href="css/player.css">
+    <link rel="stylesheet" href="css/enemy.css">
+    <link rel="stylesheet" href="css/collectible.css">
+    <link rel="stylesheet" href="css/effects.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <div id="menu">
+
+        <div class="menu-container">
+
+            <h1 id="gameTitle">
+                HIGHWAY RUSH
+            </h1>
+
+            <p class="subtitle">
+                NEON LEGENDS
+            </p>
+
+            <button id="playBtn">
+                JOGAR
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- HUD -->
+    <div id="hud">
+
+        <div class="hud-left">
+
+            <div id="score">
+                SCORE: 0
+            </div>
+
+        </div>
+
+        <div class="hud-right">
+
+            <div id="lives">
+                ❤️ 3
+            </div>
+
+            <div id="record">
+                RECORDE: 0
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ÁREA DO JOGO -->
+    <div id="game">
+
+        <!-- FUNDO -->
+        <div id="stars"></div>
+
+        <div id="city"></div>
+
+        <!-- EFEITO DE VELOCIDADE -->
+        <div id="speedLines"></div>
+
+        <!-- ESTRADA -->
+        <div id="road">
+
+            <!-- FAIXAS -->
+            <div class="lane lane-1"></div>
+            <div class="lane lane-2"></div>
+
+            <!-- JOGADOR -->
+            <div id="player">
+
+                <div class="car-window"></div>
+
+                <div class="car-light left-light"></div>
+                <div class="car-light right-light"></div>
+
+                <div class="wheel wheel-left"></div>
+                <div class="wheel wheel-right"></div>
+
+            </div>
+
+            <!-- INIMIGOS -->
+            <div id="enemiesContainer"></div>
+
+            <!-- COLETÁVEIS -->
+            <div id="collectiblesContainer"></div>
+
+            <!-- PARTÍCULAS -->
+            <div id="particlesContainer"></div>
+
+        </div>
+
+    </div>
+
+    <!-- LEVEL UP -->
+    <div id="levelUp">
+
+        <h2>NÍVEL AVANÇADO!</h2>
+
+    </div>
+
+    <!-- GAME OVER -->
+    <div id="gameOver">
+
+        <div class="game-over-box">
+
+            <h1>GAME OVER</h1>
+
+            <p id="finalScore">
+                SCORE: 0
+            </p>
+
+            <p id="bestScore">
+                RECORDE: 0
+            </p>
+
+            <button id="restartBtn">
+                JOGAR NOVAMENTE
+            </button>
+
+            <button id="backToMenuBtn">
+                VOLTAR
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- CONQUISTAS -->
+    <div id="achievementsPanel" class="panel">
+
+        <div class="panel-box">
+            <h2>CONQUISTAS</h2>
+
+            <div id="achievementsList"></div>
+
+            <button id="closeAchievementsBtn">VOLTAR</button>
+        </div>
+
+    </div>
+
+    <!-- CONFIGURAÇÕES -->
+    <div id="settingsPanel" class="panel">
+
+        <div class="panel-box">
+            <h2>CONFIGURAÇÕES</h2>
+
+            <p>Aqui você pode ajustar o som e as configurações do jogo.</p>
+            <button id="closeSettingsBtn">VOLTAR</button>
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/save.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/achievements.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/enemy.js"></script>
+    <script src="js/collectible.js"></script>
+    <script src="js/collision.js"></script>
+    <script src="js/levels.js"></script>
+
+</body>
+
+</html>

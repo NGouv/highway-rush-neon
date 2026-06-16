@@ -1,0 +1,68 @@
+#road{
+
+    width:420px;
+    height:100vh;
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:
+    linear-gradient(
+    90deg,
+    #111,
+    #222,
+    #333,
+    #222,
+    #111
+    );
+
+    border-left:5px solid cyan;
+    border-right:5px solid cyan;
+
+    overflow:hidden;
+
+}
+
+.lane{
+
+    width:8px;
+
+    height:100%;
+
+    position:absolute;
+
+    background:
+    repeating-linear-gradient(
+        white 0px,
+        white 60px,
+        transparent 60px,
+        transparent 120px
+    );
+
+}
+
+.lane-1{
+
+    left:33.3%;
+
+}
+@keyframes roadMove {
+    from {
+        background-position-y: 0px;
+    }
+    to {
+        background-position-y: 120px;
+    }
+}
+
+.lane {
+    animation: roadMove 0.6s linear infinite;
+}
+.lane-2{
+
+    left:66.6%;
+
+}

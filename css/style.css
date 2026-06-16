@@ -1,0 +1,166 @@
+/* CONFIGURAÇÕES GLOBAIS */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+}
+
+:root{
+
+    --cyan:#00ffff;
+    --blue:#0088ff;
+    --purple:#8a2be2;
+    --pink:#ff00aa;
+    --red:#ff003c;
+    --green:#00ff88;
+
+    --dark:#050505;
+    --road:#222;
+
+}
+
+body{
+
+    overflow:hidden;
+
+    font-family:
+    "Segoe UI",
+    sans-serif;
+
+    background:
+    radial-gradient(
+        circle at top,
+        #1b0035,
+        #080010,
+        #000
+    );
+
+    color:white;
+
+}
+
+#game{
+
+    width:100vw;
+    height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top, rgba(0,255,255,0.08), transparent 22%),
+        radial-gradient(circle at 20% 60%, rgba(255,0,200,0.08), transparent 16%),
+        radial-gradient(circle at 80% 55%, rgba(0,255,100,0.1), transparent 18%),
+        linear-gradient(90deg, #05050a 0%, #080919 20%, #090b14 80%, #05050a 100%);
+}
+
+#game::before,
+#game::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: calc(50vw - 210px);
+    height: 100%;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(0,255,255,0.08) 0%, transparent 45%),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 12px);
+}
+
+#game::before {
+    left: 0;
+}
+
+#game::after {
+    right: 0;
+    transform: scaleX(-1);
+}
+
+#gameOver {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#gameOver.show {
+    display: flex;
+}
+
+.game-over-box {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #ff003c;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px #ff003c;
+}
+
+.game-over-box h1 {
+    font-size: 64px;
+    margin-bottom: 30px;
+    color: #ff003c;
+    text-shadow: 0 0 20px #ff003c;
+}
+
+.game-over-box p {
+    font-size: 24px;
+    margin: 15px 0;
+    color: #00ffff;
+}
+
+#gameOver .game-over-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#restartBtn,
+#backToMenuBtn {
+    width: 100%;
+    max-width: 260px;
+    display: block;
+    margin: 18px auto 0;
+    padding: 15px 40px;
+    font-size: 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+#restartBtn {
+    background: #ff003c;
+    border-color: #ff003c;
+}
+
+#restartBtn:hover {
+    background: #cc0030;
+    box-shadow: 0 0 20px #ff003c;
+}
+
+#backToMenuBtn {
+    background: #00c8ff;
+    border-color: #00c8ff;
+}
+
+#backToMenuBtn:hover {
+    background: #00a4cc;
+    box-shadow: 0 0 20px #00c8ff;
+}

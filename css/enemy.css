@@ -1,0 +1,32 @@
+.enemy{
+
+    width:60px;
+    height:100px;
+
+    position:absolute;
+
+    border-radius:15px;
+
+    background:
+    linear-gradient(
+        to bottom,
+        #ff0044,
+        #880022
+    );
+
+    box-shadow:
+    0 0 20px red;
+
+}
+
+.enemy.suv{
+
+    height:120px;
+
+}
+
+.enemy.truck{
+
+    height:160px;
+
+}

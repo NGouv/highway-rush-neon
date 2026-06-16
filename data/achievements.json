@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Primeira Corrida",
+        "description": "Inicie sua primeira partida.",
+        "unlocked": false
+    },
+    {
+        "id": 2,
+        "name": "1000 Pontos",
+        "description": "Alcance 1000 pontos.",
+        "unlocked": false
+    },
+    {
+        "id": 3,
+        "name": "5000 Pontos",
+        "description": "Alcance 5000 pontos.",
+        "unlocked": false
+    },
+    {
+        "id": 4,
+        "name": "Colecionador",
+        "description": "Pegue 100 moedas.",
+        "unlocked": false
+    },
+    {
+        "id": 5,
+        "name": "Mestre da Estrada",
+        "description": "Chegue ao nível 5.",
+        "unlocked": false
+    }
+]

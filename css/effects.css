@@ -1,0 +1,44 @@
+@keyframes shake{
+
+    0%{
+        transform:translateX(-8px);
+    }
+
+    25%{
+        transform:translateX(8px);
+    }
+
+    50%{
+        transform:translateX(-8px);
+    }
+
+    75%{
+        transform:translateX(8px);
+    }
+
+    100%{
+        transform:translateX(0);
+    }
+
+}
+
+.shake{
+
+    animation:
+    shake .3s;
+
+}
+
+.flash{
+
+    position:absolute;
+
+    inset:0;
+
+    background:red;
+
+    opacity:.3;
+
+    pointer-events:none;
+
+}

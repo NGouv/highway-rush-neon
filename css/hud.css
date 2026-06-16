@@ -1,0 +1,40 @@
+#hud{
+
+    position:absolute;
+
+    top:20px;
+    left:20px;
+
+    z-index:100;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    width:calc(100% - 40px);
+
+}
+
+.hud-left,
+.hud-right{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+#hud div{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:white;
+
+    text-shadow:
+    0 0 10px cyan;
+
+}

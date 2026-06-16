@@ -1,0 +1,27 @@
+.coin{
+
+    width:30px;
+    height:30px;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    background:gold;
+
+    box-shadow:
+    0 0 15px gold,
+    0 0 30px gold;
+
+}
+
+.shield{
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:#00ff88;
+
+}
